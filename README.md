@@ -20,10 +20,10 @@ das ocorrências escolares.
 
 | Membro | Responsabilidade | Nome |
 | --- | --- | --- |
-| Membro 1 | Product Owner | _(a preencher)_ |
-| Membro 2 | Scrum Master | _(a preencher)_ |
-| Membro 3 | Developer — Interface e Experiência | _(a preencher)_ |
-| Membro 4 | Developer — Lógica e Dados | _(a preencher)_ |
+| Membro 1 | Product Owner | Antonio Lucas |
+| Membro 2 | Scrum Master | Marinela Neves |
+| Membro 3 | Developer — Interface e Experiência | André Muinga |
+| Membro 4 | Developer — Lógica e Dados | Patrick Franco |
 
 - [processo.md](processo.md) — acordo de trabalho do grupo (resultados da Parte I do laboratório e regras do processo).
 - Registo das sprints: [Sprint 1](sprints/sprint-1.md) · [Sprint 2](sprints/sprint-2.md) · [Sprint 3](sprints/sprint-3.md) · [Sprint 4](sprints/sprint-4.md) · [Sprint 5](sprints/sprint-5.md)

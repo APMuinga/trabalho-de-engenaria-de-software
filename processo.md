@@ -24,14 +24,14 @@ O Manifesto Ágil reconhece que os itens à direita têm valor, mas valoriza mai
 | **Membro 3** | Developer — Interface e Experiência | Desenhar e implementar a interface web responsiva e acessível; páginas, navegação, formulários e mensagens de validação; assegurar contraste, etiquetas, navegação por teclado e adaptação a computador e telemóvel; testar e corrigir problemas visuais. Lidera o módulo **Alunos e interface**. |
 | **Membro 4** | Developer — Lógica e Dados | Desenhar a estrutura de dados e as relações (utilizadores, turmas, alunos, ocorrências, medidas); implementar a autenticação e o controlo de acesso com o Membro 1; lógica de ocorrências (vários alunos, testemunhas, intervenientes), medidas e histórico individual; criar e executar testes de lógica. Lidera o módulo **Ocorrências e histórico**. |
 
-**Identificação dos integrantes** (a completar pelo grupo):
+**Identificação dos integrantes:**
 
 | Integrante | Nome completo | Conta GitHub |
 | --- | --- | --- |
-| Membro 1 — Product Owner | _(a preencher)_ | _(a preencher)_ |
-| Membro 2 — Scrum Master | _(a preencher)_ | _(a preencher)_ |
-| Membro 3 — Developer (Interface e Experiência) | _(a preencher)_ | _(a preencher)_ |
-| Membro 4 — Developer (Lógica e Dados) | _(a preencher)_ | _(a preencher)_ |
+| Membro 1 — Product Owner | Antonio Lucas | _(a preencher)_ |
+| Membro 2 — Scrum Master | Marinela Neves | _(a preencher)_ |
+| Membro 3 — Developer (Interface e Experiência) | André Muinga | `APMuinga` |
+| Membro 4 — Developer (Lógica e Dados) | Patrick Franco | `patric60k` |
 
 O Scrum Guide 2020 deixou de falar em «papéis» e passou a falar em **responsabilidades** (*accountabilities*): Product Owner, Scrum Master e Developers, todos dentro de um único Scrum Team. O grupo adota esta terminologia porque é mais precisa: não existem «chefes» nem caixas separadas, existem focos de prestação de contas. O Product Owner responde por maximizar o valor do produto e por gerir e ordenar o Product Backlog; o Scrum Master responde por estabelecer o Scrum tal como o Guia o define, facilitando os eventos e ajudando a remover impedimentos; os Developers respondem por criar o Incremento que cumpre a Definição de Pronto. As responsabilidades indicam foco, não impedem ninguém de colaborar nas restantes tarefas: tal como previsto na divisão de responsabilidades do grupo, todos participam na análise, modelação, programação, testes, integração e documentação, e cada membro deve conseguir explicar sozinho o trabalho que realizou.
 
