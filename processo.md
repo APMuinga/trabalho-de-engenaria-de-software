@@ -29,7 +29,7 @@ O Manifesto Ágil reconhece que os itens à direita têm valor, mas valoriza mai
 | Integrante | Nome completo | Conta GitHub |
 | --- | --- | --- |
 | Membro 1 — Product Owner | Antonio Lucas | _(a preencher)_ |
-| Membro 2 — Scrum Master | Marinela Neves | _(a preencher)_ |
+| Membro 2 — Scrum Master | Marinela Neves | `MarinelaNeves6` |
 | Membro 3 — Developer (Interface e Experiência) | André Muinga | `APMuinga` |
 | Membro 4 — Developer (Lógica e Dados) | Patrick Franco | `patric60k` |
 
