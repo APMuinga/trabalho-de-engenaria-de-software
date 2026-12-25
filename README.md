@@ -26,7 +26,7 @@ das ocorrências escolares.
 | Membro 4 | Developer — Lógica e Dados | _(a preencher)_ |
 
 - [processo.md](processo.md) — acordo de trabalho do grupo (resultados da Parte I do laboratório e regras do processo).
-- [sprints/sprint-1.md](sprints/sprint-1.md) — registo da Sprint 1.
+- Registo das sprints: [Sprint 1](sprints/sprint-1.md) · [Sprint 2](sprints/sprint-2.md) · [Sprint 3](sprints/sprint-3.md) · [Sprint 4](sprints/sprint-4.md) · [Sprint 5](sprints/sprint-5.md)
 - Quadro Kanban (GitHub Projects): _(link a adicionar quando o quadro for criado)_
 
 ## Como executar (frontend)
