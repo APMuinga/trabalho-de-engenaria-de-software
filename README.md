@@ -16,6 +16,19 @@ das ocorrências escolares.
 - Registo de medidas aplicadas.
 - Consulta do histórico dos alunos.
 
+## Equipa e documentação do processo
+
+| Membro | Responsabilidade | Nome |
+| --- | --- | --- |
+| Membro 1 | Product Owner | _(a preencher)_ |
+| Membro 2 | Scrum Master | _(a preencher)_ |
+| Membro 3 | Developer — Interface e Experiência | _(a preencher)_ |
+| Membro 4 | Developer — Lógica e Dados | _(a preencher)_ |
+
+- [processo.md](processo.md) — acordo de trabalho do grupo (resultados da Parte I do laboratório e regras do processo).
+- [sprints/sprint-1.md](sprints/sprint-1.md) — registo da Sprint 1.
+- Quadro Kanban (GitHub Projects): _(link a adicionar quando o quadro for criado)_
+
 ## Como executar (frontend)
 
 O frontend é uma aplicação web estática (HTML, CSS e JavaScript), sem passos de instalação nem de compilação.
